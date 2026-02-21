@@ -41,8 +41,11 @@ git push origin feature/minha-feature
 
 ---
 
+```bash
 ## Estrutura do Projeto
 📦 desafio-github-markdown
  ┣ 📜 README.md
  ┣ 📂 docs/
  ┗ 📂 tests/
+```
+
