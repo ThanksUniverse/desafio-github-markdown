@@ -37,3 +37,12 @@ git checkout -b feature/minha-feature
 git add .
 git commit -m "feat: adiciona seção no README"
 git push origin feature/minha-feature
+```
+
+---
+
+## Estrutura do Projeto
+📦 desafio-github-markdown
+ ┣ 📜 README.md
+ ┣ 📂 docs/
+ ┗ 📂 tests/
